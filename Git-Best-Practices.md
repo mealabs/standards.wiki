@@ -1,0 +1,29 @@
+## Branch Naming
+
+Since there will be multiple people working the same repositories, everyone should be working in their own development branches. Each branch should be targeted toward one specific issue and should be named in the following format:
+
+`{github username}-{issue number}`
+
+For example:
+
+* `jimde-1`
+* `AkifManzoor124-420`
+
+## Updating Your Repository/Branch
+
+Git repositories can be simply updated with `git pull`. If you have existing commits, perform the following instead: `git pull --rebase`. If you're working on your own development branch and want to pull in changes from the master branch, perform the following:
+
+```
+git checkout {your branch name}
+git rebase master
+```
+
+## Pushing And Integrating Your Branch
+
+## Commit Messages
+
+Commit messages should follow the 50/72 style:
+
+* The first line should be a short summary of your commit, with a maximum of 50 characters
+* The second line should be empty
+* Following lines can contain a more detailed description of your changes, in multiple paragraphs if necessary. Lines must wrap at 72 characters.
