@@ -9,6 +9,14 @@ For example:
 * `jimde-1`
 * `AkifManzoor124-420`
 
+Branches that are not associated with an issue number should follow the following format:
+
+`{github username}-{one to four word description}`
+
+For example:
+
+* `jimde-testing-build-script`
+
 ## Updating Your Repository/Branch
 
 Git repositories can be simply updated with `git pull`. If you have existing commits, perform the following instead: `git pull --rebase`. If you're working on your own development branch and want to pull in changes from the master branch, perform the following:
