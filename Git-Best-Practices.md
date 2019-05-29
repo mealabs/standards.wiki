@@ -34,6 +34,20 @@ You should not push commits directly to the master branch. Development should be
 
 Commit messages should follow the 50/72 style:
 
-* The first line should be a short summary of your commit, with a maximum of 50 characters
-* The second line should be empty
+* The first line should be a short summary of your commit, with a maximum of 50 characters. The end of the summary should also contain the issue number surrounded by brackets and a pound sign.
+* The second line should be empty.
 * Following lines can contain a more detailed description of your changes, in multiple paragraphs if necessary. Lines must wrap at 72 characters.
+
+Commit message summaries should also follow an imperative/present tense, ie. using add instead of added.
+
+> Describe your changes in imperative mood, e.g. "make xyzzy do frotz" instead of "[This patch] makes xyzzy do frotz" or "[I] changed xyzzy to do frotz", as if you are giving orders to the codebase to change its behaviour.
+
+Example:
+
+```
+Add build script (#42)
+
+Manually compiling an image, checking serial ports,
+then flashing the ESP board is a long and repetitive process.
+Add a build script to automate some of the testing process.
+```
