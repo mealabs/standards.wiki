@@ -20,6 +20,8 @@ git rebase master
 
 ## Pushing And Integrating Your Branch
 
+You should not push commits directly to the master branch. Development should be done on your own development branch, and integrated into the master branch using a pull request. Please select the `squash and merge` or `rebase and merge` options when creating your pull request.
+
 ## Commit Messages
 
 Commit messages should follow the 50/72 style:
