@@ -2,7 +2,9 @@
 
 Since there will be multiple people working the same repositories, everyone should be working in their own development branches. Each branch should be targeted toward one specific issue and should be named in the following format:
 
-`{github username}-{issue number}`
+`{github username}-{associated issue number}`
+
+Including the issue number in the branch name facilitates discussion of features and bug fixes. It allows the code authors to communicate what they are working on in greater detail and allows fellow developers to ask questions and post comments. 
 
 For example:
 
