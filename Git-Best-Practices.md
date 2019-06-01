@@ -1,3 +1,11 @@
+## Table of Contents
+[Branch Naming](#branch-naming)  
+[Commit Messages](#commit-messages)  
+[Updating Your Repository/Branch](#updating-repo-branch)  
+[Pushing And Integrating Your Branch](#pushing-and-integrating)  
+
+<a name="branch-naming"/>
+
 ## Branch Naming
 
 Since there will be multiple people working the same repositories, everyone should be working in their own development branches. Each branch should be targeted toward one specific issue and should be named in the following format:
@@ -18,6 +26,8 @@ Branches that are not associated with an issue number should follow the followin
 For example:
 
 * `jimde-testing-build-script`
+
+<a name="commit-messages"/>
 
 ## Commit Messages
 
@@ -41,6 +51,8 @@ then flashing the ESP board is a long and repetitive process.
 Add a build script to automate some of the testing process.
 ```
 
+<a name="updating-repo-branch"/>
+
 ## Updating Your Repository/Branch
 
 Git repositories can be simply updated with `git pull`. If you have existing commits, perform the following instead: `git pull --rebase`. If you're working on your own development branch and want to pull in changes from the master branch, perform the following:
@@ -51,6 +63,8 @@ git pull
 git checkout {your branch name}
 git rebase master
 ```
+
+<a name="pushing-and-integrating"/>
 
 ## Pushing And Integrating Your Branch
 
