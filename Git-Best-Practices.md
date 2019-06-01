@@ -19,19 +19,6 @@ For example:
 
 * `jimde-testing-build-script`
 
-## Updating Your Repository/Branch
-
-Git repositories can be simply updated with `git pull`. If you have existing commits, perform the following instead: `git pull --rebase`. If you're working on your own development branch and want to pull in changes from the master branch, perform the following:
-
-```
-git checkout {your branch name}
-git rebase master
-```
-
-## Pushing And Integrating Your Branch
-
-You should not push commits directly to the master branch. Development should be done on your own development branch, and integrated into the master branch using a pull request. Please select the `squash and merge` or `rebase and merge` options when creating your pull request.
-
 ## Commit Messages
 
 Commit messages should follow the 50/72 style:
@@ -53,3 +40,16 @@ Manually compiling an image, checking serial ports,
 then flashing the ESP board is a long and repetitive process.
 Add a build script to automate some of the testing process.
 ```
+
+## Updating Your Repository/Branch
+
+Git repositories can be simply updated with `git pull`. If you have existing commits, perform the following instead: `git pull --rebase`. If you're working on your own development branch and want to pull in changes from the master branch, perform the following:
+
+```
+git checkout {your branch name}
+git rebase master
+```
+
+## Pushing And Integrating Your Branch
+
+You should not push commits directly to the master branch. Development should be done on your own development branch, and integrated into the master branch using a pull request. Please select the `squash and merge` or `rebase and merge` options when creating your pull request.
