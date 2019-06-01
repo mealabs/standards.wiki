@@ -46,10 +46,12 @@ Add a build script to automate some of the testing process.
 Git repositories can be simply updated with `git pull`. If you have existing commits, perform the following instead: `git pull --rebase`. If you're working on your own development branch and want to pull in changes from the master branch, perform the following:
 
 ```
+git checkout master
+git pull
 git checkout {your branch name}
 git rebase master
 ```
 
 ## Pushing And Integrating Your Branch
 
-You should not push commits directly to the master branch. Development should be done on your own development branch, and integrated into the master branch using a pull request. Please select the `squash and merge` or `rebase and merge` options when creating your pull request.
+You should not push commits directly to the master branch. Development should be done on your own development branch, and integrated into the master branch using a pull request. Please select the `squash and merge` or `rebase and merge` options when creating your pull request. Pull requests require approval from at least one reviewer, ideally including the initial file author.
